@@ -1,548 +1,597 @@
 [
     {
         "id": 1,
-        "anime": "9: Ruler's Crown - Opening 1",
-        "name": "\"ResoNAnce\" by ARAKI",
-        "video": "https://eudist.animemusicquiz.com/cu1u7p85jf4nqezj.webm",
-        "mp3": "https://eudist.animemusicquiz.com/xxbv2s.mp3"
+        "anime": "2200-nen Neko no Kuni Nippon - Ending 1",
+        "name": "\"Kohakushoku no Loneliness\" by Maika Matsuya",
+        "video": "https://eudist.animemusicquiz.com/epwa8yld171ydke2.webm",
+        "mp3": "https://eudist.animemusicquiz.com/8aksst.mp3"
     },
     {
         "id": 2,
-        "anime": "Ame to Kimi to - Opening 1",
-        "name": "\"Ame to\" by Mamiko Suzuki",
-        "video": "https://eudist.animemusicquiz.com/y513l0if4v9y64hc.webm",
-        "mp3": "https://eudist.animemusicquiz.com/pd7dw3.mp3"
+        "anime": "3-nen Z-gumi Ginpachi-sensei - Ending 1",
+        "name": "\"Underclass HERO\" by LONGMAN",
+        "video": "https://eudist.animemusicquiz.com/wtr7ue13i7w38wus.webm",
+        "mp3": "https://eudist.animemusicquiz.com/3b45aa.mp3"
     },
     {
         "id": 3,
-        "anime": "Ansatsu Kyoushitsu (Rebroadcast) - Opening 2",
-        "name": "\"Last Look\" by Keina Suda",
-        "video": "https://eudist.animemusicquiz.com/ff9i64wk52viect8.webm",
-        "mp3": "https://eudist.animemusicquiz.com/7ekz74.mp3"
+        "anime": "Akujiki Reijou to Kyouketsu Koushaku - Ending 1",
+        "name": "\"Kibou Kodou\" by Shunichi Toki",
+        "video": "https://eudist.animemusicquiz.com/1u6ase2n8avksg74.webm",
+        "mp3": "https://eudist.animemusicquiz.com/80pngz.mp3"
     },
     {
         "id": 4,
-        "anime": "Arknights: Enshin Shomei/Rise from Ember - Opening 1",
-        "name": "\"End of Days\" by ReoNa",
-        "video": "https://eudist.animemusicquiz.com/u68hzoidt3hla6al.webm",
-        "mp3": "https://eudist.animemusicquiz.com/iyvufk.mp3"
+        "anime": "Alma-chan wa Kazoku ni Naritai - Ending 1",
+        "name": "\"Arifuretetai\" by KAF",
+        "video": "https://eudist.animemusicquiz.com/rlts21nhl4jfkj02.webm",
+        "mp3": "https://eudist.animemusicquiz.com/j2psm3.mp3"
     },
     {
         "id": 5,
-        "anime": "Bad Girl - Opening 1",
-        "name": "\"Super Big Love!\" by Tenrou-gun",
-        "video": "https://eudist.animemusicquiz.com/nmr7nxquu2bo6wtz.webm",
-        "mp3": "https://eudist.animemusicquiz.com/m7365r.mp3"
+        "anime": "Anila to Cocora - Ending 1",
+        "name": "\"Good Rakko\" by Shuuta Morishima & Shugo Nakamura",
+        "video": "https://eudist.animemusicquiz.com/bj7puy3c6ozilv2o.webm",
+        "mp3": "https://eudist.animemusicquiz.com/ynsf79.mp3"
     },
     {
         "id": 6,
-        "anime": "Binan Koukou Chikyuu Bouei-bu Haikara! - Opening 1",
-        "name": "\"Haikara de GO!!\" by Haikara Roman-dan",
-        "video": "https://eudist.animemusicquiz.com/b6ez1y5kzb1spnay.webm",
-        "mp3": null
+        "anime": "Ansatsu Kyoushitsu 2nd Season (Rebroadcast) - Ending 1",
+        "name": "\"Infinity karat\" by Nanami Urara",
+        "video": "https://eudist.animemusicquiz.com/9w4d5rfx78enuv8j.webm",
+        "mp3": "https://eudist.animemusicquiz.com/y3jh0e.mp3"
     },
     {
         "id": 7,
-        "anime": "Bullet/Bullet - Opening 1",
-        "name": "\"WORK HARD\" by CHANMINA",
-        "video": "https://eudist.animemusicquiz.com/uw6fgywsx2pagp38.webm",
-        "mp3": null
+        "anime": "Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no da ga - Ending 1",
+        "name": "\"Like Gravity\" by BONNIE PINK",
+        "video": "https://eudist.animemusicquiz.com/xin315ldtkuohbt4.webm",
+        "mp3": "https://eudist.animemusicquiz.com/hbcmfy.mp3"
     },
     {
         "id": 8,
-        "anime": "Busamen Gachi Fighter - Opening 1",
-        "name": "\"My Way\" by TEMPEST",
-        "video": "https://eudist.animemusicquiz.com/1byly5biubc204uj.webm",
-        "mp3": null
+        "anime": "Ao no Orchestra Season 2 - Ending 1",
+        "name": "\"Ao no Mahou\" by ChoQMay",
+        "video": "https://eudist.animemusicquiz.com/7u07bam891lqn4wd.webm",
+        "mp3": "https://eudist.animemusicquiz.com/zlp6qs.mp3"
     },
     {
         "id": 9,
-        "anime": "Busu ni Hanataba wo. - Opening 1",
-        "name": "\"BLOOM\" by TWS feat. Ayumu Imazu",
-        "video": "https://eudist.animemusicquiz.com/9n5wbvdssh6kxju8.webm",
-        "mp3": "https://eudist.animemusicquiz.com/iyqi3e.mp3"
+        "anime": "Aru Hi, Ohime-sama ni Natte shimatta Ken ni Tsuite - Ending 1",
+        "name": "\"Sono Hitomi de\" by XAI",
+        "video": "https://eudist.animemusicquiz.com/sky9besohjlfu8cf.webm",
+        "mp3": "https://eudist.animemusicquiz.com/6ezav3.mp3"
     },
     {
         "id": 10,
-        "anime": "Cardfight!! Vanguard: Divinez Deluxe Kesshou-hen - Opening 1",
-        "name": "\"Feathered Dreams\" by Morfonica",
-        "video": "https://eudist.animemusicquiz.com/lgysshucqtinr6r5.webm",
-        "mp3": null
+        "anime": "Beyblade X - Ending 4",
+        "name": "\"Uzu\" by imase",
+        "video": "https://eudist.animemusicquiz.com/oumf8em62vq56v7e.webm",
+        "mp3": "https://eudist.animemusicquiz.com/0bqgii.mp3"
     },
     {
         "id": 11,
-        "anime": "Chibi Godzilla no Gyakushuu 3rd Season - Opening 1",
-        "name": "\"Kaijuu-tou\" by Wednesday Campanella",
-        "video": "https://eudist.animemusicquiz.com/3wyzdxua0catbvp2.webm",
-        "mp3": null
+        "anime": "Boku no Hero Academia Final Season - Ending 1",
+        "name": "\"I\" by BUMP OF CHICKEN",
+        "video": "https://eudist.animemusicquiz.com/4jvh3o8jm8c66pj6.webm",
+        "mp3": "https://eudist.animemusicquiz.com/y0mmre.mp3"
     },
     {
         "id": 12,
-        "anime": "City the Animation - Opening 1",
-        "name": "\"Hello\" by Furui Riho",
-        "video": "https://eudist.animemusicquiz.com/up56u564ysh73de0.webm",
-        "mp3": null
+        "anime": "Bukiyou na Senpai. - Ending 1",
+        "name": "\"Bukiyou ni Kimi no Tonari\" by Ami Maeshima",
+        "video": "https://eudist.animemusicquiz.com/7tewj62c59lvwvr0.webm",
+        "mp3": "https://eudist.animemusicquiz.com/t61tkt.mp3"
     },
     {
         "id": 13,
-        "anime": "Clevatess: Majuu no Ou to Akago to Shikabane no Yuusha - Opening 1",
-        "name": "\"Ruler\" by Mayu Maeshima",
-        "video": "https://eudist.animemusicquiz.com/5xj2ukxxc5rw2zwz.webm",
-        "mp3": "https://eudist.animemusicquiz.com/oij3rf.mp3"
+        "anime": "Cat's♥Eye - Ending 1",
+        "name": "\"CAT'S EYE\" by Ado",
+        "video": "https://eudist.animemusicquiz.com/li8kirvmjw9dii19.webm",
+        "mp3": "https://eudist.animemusicquiz.com/ffdvwx.mp3"
     },
     {
         "id": 14,
-        "anime": "Dandadan 2nd Season - Opening 1",
-        "name": "\"Kakumei Douchuu\" by AiNA THE END",
-        "video": "https://eudist.animemusicquiz.com/qh8wmvitszbs1a03.webm",
-        "mp3": null
+        "anime": "Chanto Suenai Kyuuketsuki-chan - Ending 1",
+        "name": "\"Senkou Hanabi\" by H△G & Minami Tanaka",
+        "video": "https://eudist.animemusicquiz.com/2or1qbwwo2nl4336.webm",
+        "mp3": "https://eudist.animemusicquiz.com/36k3l0.mp3"
     },
     {
         "id": 15,
-        "anime": "Dekin no Mogura - Opening 1",
-        "name": "\"Kamidanomi\" by syudou",
-        "video": "https://eudist.animemusicquiz.com/mb8nexgm0gm2byfl.webm",
-        "mp3": null
+        "anime": "Chichi wa Eiyuu, Haha wa Seirei, Musume no Watashi wa Tenseisha. - Ending 1",
+        "name": "\"Family\" by Yui Nishio",
+        "video": "https://eudist.animemusicquiz.com/a2lasy5al181vuw1.webm",
+        "mp3": "https://eudist.animemusicquiz.com/yboj15.mp3"
     },
     {
         "id": 16,
-        "anime": "Dr. Stone: Science Future Part 2 - Opening 1",
-        "name": "\"SUPERNOVA\" by KANA-BOON",
-        "video": "https://eudist.animemusicquiz.com/0qxl3c30tyruzwu7.webm",
-        "mp3": null
+        "anime": "Chikyuu no Latair - Ending 1",
+        "name": "\"Chikyuu no Orchestra\" by Earth Savers & Yukari Tamura",
+        "video": "https://eudist.animemusicquiz.com/poggcaj46vnoj3iv.webm",
+        "mp3": "https://eudist.animemusicquiz.com/iraq2cy3ft53z2r3.mp3"
     },
     {
         "id": 17,
-        "anime": "Dungeons & Television - Opening 1",
-        "name": "\"Kaze no Ishizue\" by Chika Haneta",
-        "video": "https://files.catbox.moe/ui6bfa.mp4",
-        "mp3": null
+        "anime": "Chitose-kun wa Ramune Bin no Naka - Ending 1",
+        "name": "\"Kagerou\" by Cidergirl",
+        "video": "https://eudist.animemusicquiz.com/r5tknr0mtbcinfl4.webm",
+        "mp3": "https://eudist.animemusicquiz.com/qsolgw.mp3"
     },
     {
         "id": 18,
-        "anime": "Fermat no Ryouri - Opening 1",
-        "name": "\"Maillard\" by OSHIKIKEIGO",
-        "video": "https://eudist.animemusicquiz.com/1lq6naf6u3owf36m.webm",
-        "mp3": null
+        "anime": "Chou Futsuu Mahou Shoujo Asumi Toruverse - Ending 1",
+        "name": "\"Rebirth*ible\" by Arisa Noto & Kaori Ishihara",
+        "video": "https://eudist.animemusicquiz.com/7yz7ttm28s7l0ykt.webm",
+        "mp3": "https://eudist.animemusicquiz.com/uy4auf.mp3"
     },
     {
         "id": 19,
-        "anime": "Food Court de, Mata Ashita. - Opening 1",
-        "name": "\"Mikansei ni Matataite\" by Oisicle Melonpan",
-        "video": "https://eudist.animemusicquiz.com/jzar0w9nnmmtzb4x.webm",
-        "mp3": null
+        "anime": "Debu to Love to Ayamachi to! - Ending 1",
+        "name": "\"Watashi de Yokatta!!!\" by Yuuma Uchida",
+        "video": "https://eudist.animemusicquiz.com/m9603gu3a0czq5cy.webm",
+        "mp3": "https://eudist.animemusicquiz.com/qa3bjr.mp3"
     },
     {
         "id": 20,
-        "anime": "Futari Solo Camp - Opening 1",
-        "name": "\"Akari wa Tooku\" by Skirt",
-        "video": "https://eudist.animemusicquiz.com/nu92jjogk580k68d.webm",
-        "mp3": null
+        "anime": "Digimon Beatbreak - Ending 1",
+        "name": "\"beat up\" by Ai Tomioka",
+        "video": "https://eudist.animemusicquiz.com/3jtt2s0q2z97jm8w.webm",
+        "mp3": "https://eudist.animemusicquiz.com/948rjt.mp3"
     },
     {
         "id": 21,
-        "anime": "GaCen Shoujo to Ibunka Kouryuu - Opening 1",
-        "name": "\"Futari no Start Button\" by Sally Amaki & Reo Osanai",
-        "video": "https://eudist.animemusicquiz.com/76hl2kb9ksopqtjn.webm",
-        "mp3": null
+        "anime": "Disney Twisted-Wonderland: The Animation - Episode of Heartslabyul - Ending 1",
+        "name": "\"Obedience\" by Natsuki Hanae, Seiichirou Yamashita, Chiaki Kobayashi, Tatsuyuki Kobayashi, Ryouta Suzuki",
+        "video": "https://eudist.animemusicquiz.com/ufi4isyaz4vm2pir.webm",
+        "mp3": "https://eudist.animemusicquiz.com/sgobd5.mp3"
     },
     {
         "id": 22,
-        "anime": "Gachiakuta - Opening 1",
-        "name": "\"HUGs\" by Paledusk",
-        "video": "https://eudist.animemusicquiz.com/5cnqfp76w59uran4.webm",
-        "mp3": "https://eudist.animemusicquiz.com/dgv225.mp3"
+        "anime": "Doraemon (2005) - Ending 37",
+        "name": "\"Moshi Monogatari\" by Tani Yuuki",
+        "video": "https://eudist.animemusicquiz.com/dio3jf4t9p1plzos.webm",
+        "mp3": "https://eudist.animemusicquiz.com/na10eh.mp3"
     },
     {
         "id": 23,
-        "anime": "Ginga Tokkyuu Milky☆Subway - Opening 1",
-        "name": "\"Ginga-kei made Tonde Ike!\" by Candies",
-        "video": "https://eudist.animemusicquiz.com/f3jvanlwkcmswh8k.webm",
-        "mp3": null
+        "anime": "Egao no Taenai Shokuba desu. - Ending 1",
+        "name": "\"Thankful\" by Sizuk feat. Nagi Yanagi",
+        "video": "https://eudist.animemusicquiz.com/kfsgrfrf38egxvr8.webm",
+        "mp3": "https://eudist.animemusicquiz.com/0ki2ha.mp3"
     },
     {
         "id": 24,
-        "anime": "Grand Blue Season 2 - Opening 1",
-        "name": "\"Seishun Towa\" by Shonan no Kaze feat. Atarashii Gakkou no Leaders",
-        "video": "https://eudist.animemusicquiz.com/iyjxlpm35a8br16c.webm",
-        "mp3": null
+        "anime": "Fumetsu no Anata e Season 3 - Ending 1",
+        "name": "\"Recollections\" by Masashi Hamauzu",
+        "video": "https://eudist.animemusicquiz.com/c4wzwzahcrfargmf.webm",
+        "mp3": "https://eudist.animemusicquiz.com/uqpac0.mp3"
     },
     {
         "id": 25,
-        "anime": "Hikaru ga Shinda Natsu - Opening 1",
-        "name": "\"Saikai\" by Vaundy",
-        "video": "https://eudist.animemusicquiz.com/vyn2ng5tspz1rgqu.webm",
-        "mp3": null
+        "anime": "Future Kid Takara - Ending 1",
+        "name": "\"Chikyuu no Namida -FUTURE KID TAKARA-\" by Yuki Kaji & Honoka Yoshida",
+        "video": "https://eudist.animemusicquiz.com/f49ukeon4rnhhp5h.webm",
+        "mp3": "https://eudist.animemusicquiz.com/rduavf.mp3"
     },
     {
         "id": 26,
-        "anime": "Hotel Inhumans - Opening 1",
-        "name": "\"Mr. Moonlight\" by imase",
-        "video": "https://eudist.animemusicquiz.com/fzday26pi3ghdyfb.webm",
-        "mp3": null
+        "anime": "Gachiakuta - Ending 2",
+        "name": "\"Ban\" by karanoah",
+        "video": "https://eudist.animemusicquiz.com/9f2jlq27z5mk0sxo.webm",
+        "mp3": "https://eudist.animemusicquiz.com/094rlg.mp3"
     },
     {
         "id": 27,
-        "anime": "Isekai Mokushiroku Mynoghra: Hametsu no Bunmei de Hajimeru Sekai Seifuku - Opening 1",
-        "name": "\"Majestic Catastrophe\" by Rico Sasaki",
-        "video": "https://eudist.animemusicquiz.com/3zthvhkuzzkhbv0a.webm",
-        "mp3": "https://eudist.animemusicquiz.com/y37ka9.mp3"
+        "anime": "Ganglion - Ending 1",
+        "name": "\"Miracle\" by NIKO NIKO TAN TAN",
+        "video": "https://eudist.animemusicquiz.com/dut6o38va4j7pshi.webm",
+        "mp3": "https://eudist.animemusicquiz.com/q40nkj.mp3"
     },
     {
         "id": 28,
-        "anime": "Jibaku Shounen Hanako-kun 2 Part 2 - Opening 1",
-        "name": "\"Kagome Kagome\" by Masayoshi Ooishi",
-        "video": "https://eudist.animemusicquiz.com/1jrf2qsuyrb06dx0.webm",
-        "mp3": null
+        "anime": "Ganso! Bandori-chan - Ending 1",
+        "name": "\"Ganso! Bandori-chan no Theme\" by Aimi×Ayane Sakura×Ami Maeshima×Aina Aiba×Miku Itou×Raychell×Amane Shindou×Hina Youmiya×Rico Sasaki×Nakamachi Arale",
+        "video": "https://eudist.animemusicquiz.com/t4v16vas458xhqqs.webm",
+        "mp3": "https://eudist.animemusicquiz.com/76wdk6.mp3"
     },
     {
         "id": 29,
-        "anime": "Jidou Hanbaiki ni Umarekawatta Ore wa Meikyuu wo Samayou 2nd Season - Opening 1",
-        "name": "\"Mirai Cider\" by BRADIO",
-        "video": "https://eudist.animemusicquiz.com/gm5lxrzl9mb176p3.webm",
-        "mp3": "https://eudist.animemusicquiz.com/5oqanv.mp3"
+        "anime": "Gnosia - Ending 1",
+        "name": "\"Loo% Who%\" by Ling Tosite Sigure",
+        "video": "https://eudist.animemusicquiz.com/9duyl5t0lw0wp6ss.webm",
+        "mp3": "https://eudist.animemusicquiz.com/vz7273.mp3"
     },
     {
         "id": 30,
-        "anime": "Jigoku Sensei Nube (2025) - Opening 1",
-        "name": "\"POWER -Akuryou Taisan-\" by -Shintenchi Kaibyaku Shudan- Zigzag",
-        "video": "https://eudist.animemusicquiz.com/dv8f29ht2vom1src.webm",
-        "mp3": "https://eudist.animemusicquiz.com/177gp4.mp3"
+        "anime": "Guilty Hole - Ending 1",
+        "name": "\"Ai Yume Guilty\" by Asahi Tachibana",
+        "video": "https://eudist.animemusicquiz.com/mux1e1bf5roz79pw.webm",
+        "mp3": "https://eudist.animemusicquiz.com/0ajinr.mp3"
     },
     {
         "id": 31,
-        "anime": "Kaijuu 8-gou 2nd Season - Opening 1",
-        "name": "\"You Can't Run From Yourself\" by Aurora",
-        "video": "https://eudist.animemusicquiz.com/uqy9qw8pndk3dsad.webm",
-        "mp3": "https://eudist.animemusicquiz.com/dw6u6j.mp3"
+        "anime": "Hasan Fugou: The Richest Man in the Game - Ending 1",
+        "name": "\"Pika Loop\" by Mashiro Kanon",
+        "video": "https://eudist.animemusicquiz.com/yim5hglzeyoros6e.webm",
+        "mp3": "https://eudist.animemusicquiz.com/k79r3k.mp3"
     },
     {
         "id": 32,
-        "anime": "Kakkou no Iinazuke Season 2 - Opening 1",
-        "name": "\"Kimi ga Kureta Mono\" by asmi",
-        "video": "https://eudist.animemusicquiz.com/ibz6uj64fteemtik.webm",
-        "mp3": "https://eudist.animemusicquiz.com/oa2civ.mp3"
+        "anime": "Heika Watashi o Wasurete Kudasai - Ending 1",
+        "name": "\"Melting White\" by Kodai Matsuura",
+        "video": "https://eudist.animemusicquiz.com/f9edtveujekxaoz3.webm",
+        "mp3": "https://eudist.animemusicquiz.com/05rj3p.mp3"
     },
     {
         "id": 33,
-        "anime": "Kamitsubaki-shi Kensetsuchuu. - Opening 1",
-        "name": "\"Utahime\" by V.W.P -Virtual Witch Phenomenon-",
-        "video": "https://eudist.animemusicquiz.com/qduxqm4uqh4xl6z0.webm",
-        "mp3": "https://eudist.animemusicquiz.com/mnssz8.mp3"
+        "anime": "Himitsu no AiPri: Ring-hen - Ending 2",
+        "name": "\"Cinderella no Lalala♡\" by Cho Tokimeki♡Sendenbu",
+        "video": "https://eudist.animemusicquiz.com/0dv47addgumdmhuu.webm",
+        "mp3": "https://eudist.animemusicquiz.com/88j8e1.mp3"
     },
     {
         "id": 34,
-        "anime": "Kanojo, Okarishimasu 4th Season - Opening 1",
-        "name": "\"Umitsuki\" by ClariS",
-        "video": "https://eudist.animemusicquiz.com/0yz7at6eism6w7j1.webm",
-        "mp3": "https://eudist.animemusicquiz.com/f734y8.mp3"
+        "anime": "Hyakushou Kizoku 3rd Season - Ending 1",
+        "name": "\"Kage ni Nari Hinata ni Nari\" by pachae",
+        "video": "https://eudist.animemusicquiz.com/riiee9sudfzax32u.webm",
+        "mp3": "https://eudist.animemusicquiz.com/lwrf8s.mp3"
     },
     {
         "id": 35,
-        "anime": "Kaoru Hana wa Rin to Saku - Opening 1",
-        "name": "\"Manazashi wa Hikari\" by Tatsuya Kitani",
-        "video": "https://eudist.animemusicquiz.com/1n91xr7aot9ptg39.webm",
-        "mp3": null
+        "anime": "Isekai Quartet 3 - Ending 1",
+        "name": "\"Kimi Iro, Boku Iro\" by Konomi Suzuki, Kashitaro Ito",
+        "video": "https://eudist.animemusicquiz.com/y1rgkrozaucutv7x.webm",
+        "mp3": "https://eudist.animemusicquiz.com/zut7uw.mp3"
     },
     {
         "id": 36,
-        "anime": "Karaoke Iko! - Opening 1",
-        "name": "\"HOWL\" by Ayumu Imazu",
-        "video": "https://eudist.animemusicquiz.com/gb6bo8m0ivtpxyh2.webm",
-        "mp3": null
+        "anime": "Jochum Season 2 - Ending 1",
+        "name": "\"Super☆Happy Happy\" by JOCHUM",
+        "video": "https://eudist.animemusicquiz.com/engvke1d8tq3d5j4.webm",
+        "mp3": "https://eudist.animemusicquiz.com/527enx.mp3"
     },
     {
         "id": 37,
-        "anime": "Kijin Gentoushou - Opening 2",
-        "name": "\"Ash\" by [Alexandros]",
-        "video": "https://eudist.animemusicquiz.com/hw6q5cg4ccbe6tdf.webm",
-        "mp3": "https://eudist.animemusicquiz.com/6u58va.mp3"
+        "anime": "Kakuriyo no Yadomeshi Ni - Ending 1",
+        "name": "\"Namida no Recipe\" by Nao Touyama",
+        "video": "https://eudist.animemusicquiz.com/0ph6drsn9l2cv03u.webm",
+        "mp3": "https://eudist.animemusicquiz.com/4hrtzb.mp3"
     },
     {
         "id": 38,
-        "anime": "Kizetsu Yuusha to Ansatsu-hime - Opening 1",
-        "name": "\"Tenden Barabara\" by Yoshino",
-        "video": "https://eudist.animemusicquiz.com/1hnh92n6bk2gap90.webm",
-        "mp3": null
+        "anime": "Kao ni Denai Kashiwada-san to Kao ni Deru Oota-kun - Ending 1",
+        "name": "\"Amanojaku Hero\" by Sangatsu no Phantasia",
+        "video": "https://eudist.animemusicquiz.com/mq1gaqwyiwadwtz8.webm",
+        "mp3": "https://eudist.animemusicquiz.com/9crrjr.mp3"
     },
     {
         "id": 39,
-        "anime": "Kizu darake Seijo yori Houfuku wo Komete - Opening 1",
-        "name": "\"DiZZY\" by Reina Washio",
-        "video": "https://eudist.animemusicquiz.com/ehst5o1h16alucb0.webm",
-        "mp3": null
+        "anime": "Kekkon Yubiwa Monogatari II - Ending 1",
+        "name": "\"any if\" by Akari Kitou",
+        "video": "https://eudist.animemusicquiz.com/psh5kviy9vfub3fs.webm",
+        "mp3": "https://eudist.animemusicquiz.com/rq5xtm.mp3"
     },
     {
         "id": 40,
-        "anime": "Koujo Denka no Kateikyoushi - Opening 1",
-        "name": "\"Wish for you\" by Ami Maeshima",
-        "video": "https://eudist.animemusicquiz.com/8ibtdw261u4vg8et.webm",
-        "mp3": "https://eudist.animemusicquiz.com/tbm5mz.mp3"
+        "anime": "Kikaijikake no Marie - Ending 1",
+        "name": "\"Cross heart~Itsuwari no Nai Kimochi\" by Nao Touyama",
+        "video": "https://eudist.animemusicquiz.com/qbcg3zuh7rcmhbrg.webm",
+        "mp3": "https://eudist.animemusicquiz.com/6420ov.mp3"
     },
     {
         "id": 41,
-        "anime": "Leviathan - Opening 1",
-        "name": "\"Paths Combine\" by Joe Hisaishi",
-        "video": "https://eudist.animemusicquiz.com/cdodao4e8tegya62.webm",
-        "mp3": "https://eudist.animemusicquiz.com/p40qcn.mp3"
+        "anime": "Kimi to Koete Koi ni Naru - Ending 1",
+        "name": "\"Kimi ni Naretara\" by Yoh Kamiyama",
+        "video": "https://eudist.animemusicquiz.com/ep77gs1kbcjgkqp3.webm",
+        "mp3": "https://eudist.animemusicquiz.com/a14b7n.mp3"
     },
     {
         "id": 42,
-        "anime": "Mattaku Saikin no Tantei to Kitara - Opening 1",
-        "name": "\"Suffer\" by Taiiku Okazaki",
-        "video": "https://eudist.animemusicquiz.com/hduy2bvbjhk0mjla.webm",
-        "mp3": "https://eudist.animemusicquiz.com/2yfb60.mp3"
+        "anime": "Kingdom 6th Season - Ending 1",
+        "name": "\"Houkou\" by Tomonari Sora",
+        "video": "https://eudist.animemusicquiz.com/hr9boz8g0w4ktlzv.webm",
+        "mp3": "https://eudist.animemusicquiz.com/axfeug.mp3"
     },
     {
         "id": 43,
-        "anime": "Meitantei Conan - Opening 60",
-        "name": "\"Poker Face\" by amyuri",
-        "video": "https://eudist.animemusicquiz.com/uyihqjs1mzi8xnlp.webm",
-        "mp3": "https://eudist.animemusicquiz.com/fryoa9.mp3"
+        "anime": "Koala Enikki - Ending 1",
+        "name": "\"Niji to\" by Punipunidenki feat. Kan Sano",
+        "video": "https://eudist.animemusicquiz.com/xwjc86t48l9cutd3.webm",
+        "mp3": "https://eudist.animemusicquiz.com/zmgo3z.mp3"
     },
     {
         "id": 44,
-        "anime": "Mikadono San Shimai wa Angai, Choroi. - Opening 1",
-        "name": "\"Kimi ni Fusawashii Kiseki\" by Nichiyoubi no MAISONdes",
-        "video": "https://eudist.animemusicquiz.com/iqkrgvdfwfjvfocn.webm",
-        "mp3": "https://eudist.animemusicquiz.com/79vxnt.mp3"
+        "anime": "Let's Play: Quest-darake no My Life - Ending 1",
+        "name": "\"Left & Right\" by Toshinobu Kubota",
+        "video": "https://eudist.animemusicquiz.com/fanqslb4p396ixjo.webm",
+        "mp3": "https://eudist.animemusicquiz.com/fovsr2.mp3"
     },
     {
         "id": 45,
-        "anime": "Mizu Zokusei no Mahoutsukai - Opening 1",
-        "name": "\"Blue Motion\" by Meiyo Densetsu",
-        "video": "https://eudist.animemusicquiz.com/ktov1d3n6km4wkaw.webm",
-        "mp3": null
+        "anime": "Luo Xiao Hei Senki - Ending 1",
+        "name": "\"Pastoral\" by Aimer",
+        "video": "https://eudist.animemusicquiz.com/19umkx7ojzil4rdt.webm",
+        "mp3": "https://eudist.animemusicquiz.com/hx7r9h.mp3"
     },
     {
         "id": 46,
-        "anime": "Muchuu sa, Kimi ni. - Opening 1",
-        "name": "\"Rubble\" by Keina Suda",
-        "video": "https://eudist.animemusicquiz.com/7xx533hspirj1q29.webm",
-        "mp3": null
+        "anime": "Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi, Tsuihou sarete Saikyou o Mezashimasu - Ending 1",
+        "name": "\"Kakera\" by aruma",
+        "video": "https://eudist.animemusicquiz.com/1for1i5al92r2sce.webm",
+        "mp3": "https://eudist.animemusicquiz.com/l0eib1.mp3"
     },
     {
         "id": 47,
-        "anime": "Necronomico no Cosmic Horror Show - Opening 1",
-        "name": "\"Kakushouron\" by Ryushen",
-        "video": "https://eudist.animemusicquiz.com/flpcin3b2fc27yk3.webm",
-        "mp3": null
+        "anime": "Monster Strike: Deadverse Reloaded - Ending 1",
+        "name": "\"THE GAME\" by YZERR",
+        "video": "https://eudist.animemusicquiz.com/qymdiwgu1smjzuia.webm",
+        "mp3": "https://eudist.animemusicquiz.com/ym43u4.mp3"
     },
     {
         "id": 48,
-        "anime": "Neko no Kuro-chan: Ordinary Days - Opening 1",
-        "name": "\"Neko no Kuro-chan\" by pinkskirt",
-        "video": "https://files.catbox.moe/bzrbe9.mp4",
-        "mp3": null
+        "anime": "Mushoku no Eiyuu: Betsu ni Skill Nanka Iranakattan da ga - Ending 1",
+        "name": "\"Kiseki Nanka Iranai\" by Utahime Dream Allstars",
+        "video": "https://eudist.animemusicquiz.com/qcjr6gn8jngycbwq.webm",
+        "mp3": "https://eudist.animemusicquiz.com/tyu3y1.mp3"
     },
     {
         "id": 49,
-        "anime": "New Panty & Stocking with Garterbelt - Opening 1",
-        "name": "\"Theme of New PANTY & STOCKING\" by TeddyLoid & ☆Taku Takahashi with Ashley & E.V.P",
-        "video": "https://eudist.animemusicquiz.com/vzamjaitqinl692t.webm",
-        "mp3": "https://eudist.animemusicquiz.com/l8zu2p.mp3"
+        "anime": "Nageki no Bourei wa Intai shitai 2nd Season - Ending 1",
+        "name": "\"Yume e no Hitokakera\" by i☆Ris",
+        "video": "https://eudist.animemusicquiz.com/o1ajaxjz5a2n3r91.webm",
+        "mp3": "https://eudist.animemusicquiz.com/sdtes0.mp3"
     },
     {
         "id": 50,
-        "anime": "Nukitashi the Animation - Opening 1",
-        "name": "\"Utopia or Dystopia\" by Yuki Yumeno",
-        "video": "https://eudist.animemusicquiz.com/c74bhuw442g9ryex.webm",
-        "mp3": "https://eudist.animemusicquiz.com/3nh2ti.mp3"
+        "anime": "Neko no Kura-chan: Ordinary Days - Ending 2",
+        "name": "\"NewGame+\" by Haruko Momoi",
+        "video": "https://eudist.animemusicquiz.com/2o9fc9fok10d7eyw.webm",
+        "mp3": "https://eudist.animemusicquiz.com/2d6fi2.mp3"
     },
     {
         "id": 51,
-        "anime": "Nyaight of the Living Cat - Opening 1",
-        "name": "\"CAT CITY\" by THE YELLOW MONKEY",
-        "video": "https://eudist.animemusicquiz.com/6v1wd7389oumv5o3.webm",
-        "mp3": "https://eudist.animemusicquiz.com/fnj210.mp3"
+        "anime": "Ninja to Gokudou - Ending 1",
+        "name": "\"Until You Die Out\" by Fear, and Loathing in Las Vegas",
+        "video": "https://eudist.animemusicquiz.com/uw9yu53c4v6vo4dn.webm",
+        "mp3": "https://eudist.animemusicquiz.com/3b0cqp.mp3"
     },
     {
         "id": 52,
-        "anime": "One Piece - Opening 28",
-        "name": "\"Carmine\" by ELLEGARDEN",
-        "video": "https://eudist.animemusicquiz.com/cpk6za7n0ir1nx3y.webm",
-        "mp3": null
+        "anime": "Nmeneko - Ending 3",
+        "name": "\"Eeny Meeny Maigo\" by Ookami Mio",
+        "video": "https://eudist.animemusicquiz.com/a4erhoyqjy2r2up6.webm",
+        "mp3": "https://eudist.animemusicquiz.com/xfyfnl.mp3"
     },
     {
         "id": 53,
-        "anime": "Onmyou Kaiten Re:Verse - Opening 1",
-        "name": "\"CRY OUT CRY OVER\" by Who-ya Extended",
-        "video": "https://eudist.animemusicquiz.com/6ur4dseo01e7gzn7.webm",
-        "mp3": null
+        "anime": "Nohara Hiroshi: Hiru Meshi no Ryuugi - Ending 1",
+        "name": "\"Kyou no Gohan wa Nandarou na\" by Saba Sister",
+        "video": "https://eudist.animemusicquiz.com/hin44zgo832n89ga.webm",
+        "mp3": "https://eudist.animemusicquiz.com/sfd94o.mp3"
     },
     {
         "id": 54,
-        "anime": "Osomatsu-san 4th Season - Opening 1",
-        "name": "\"Osomatsu-san no Bombashe!\" by DA PUMP",
-        "video": "https://eudist.animemusicquiz.com/zn5knzn5o8nnzcjl.webm",
-        "mp3": "https://eudist.animemusicquiz.com/b4tmea.mp3"
+        "anime": "One Punch Man 3 - Ending 1",
+        "name": "\"Soko ni Aru Akari\" by Makoto Furukawa",
+        "video": "https://eudist.animemusicquiz.com/7jsuteet24a0jf0c.webm",
+        "mp3": "https://eudist.animemusicquiz.com/8ebaex.mp3"
     },
     {
         "id": 55,
-        "anime": "Puniru wa Kawaii Slime 2nd Season - Opening 1",
-        "name": "\"Brun-Brun\" by Yuu Sasahara",
-        "video": "https://eudist.animemusicquiz.com/u164uce7ykecm2vo.webm",
-        "mp3": null
+        "anime": "Pokemon Episode: Mega Evolution - Ending 1",
+        "name": "\"You\" by Yuzu",
+        "video": "https://eudist.animemusicquiz.com/pscbdb9lepk471s7.webm",
+        "mp3": "https://eudist.animemusicquiz.com/j87d0t.mp3"
     },
     {
         "id": 56,
-        "anime": "Ruri no Houseki - Opening 1",
-        "name": "\"Hikari no Sumika\" by Rei Yasuda",
-        "video": "https://eudist.animemusicquiz.com/e4xmwtwrvws1clmq.webm",
-        "mp3": null
+        "anime": "Pokemon: Rising Again - Ending 1",
+        "name": "\"Nete mo Samete mo\" by Polkadot Stingray",
+        "video": "https://eudist.animemusicquiz.com/td5a5tn87ikb1ag1.webm",
+        "mp3": "https://eudist.animemusicquiz.com/iuvsat.mp3"
     },
     {
         "id": 57,
-        "anime": "Sakamoto Days Part 2 - Opening 1",
-        "name": "\"Method\" by Kroi",
-        "video": "https://eudist.animemusicquiz.com/14uytbcukigqfkpv.webm",
-        "mp3": null
+        "anime": "Potion, Wagami o Tasukeru - Ending 1",
+        "name": "\"MIRACRAID\" by TRiDENT",
+        "video": "https://eudist.animemusicquiz.com/b0h0nzjnwfsn776v.webm",
+        "mp3": "https://eudist.animemusicquiz.com/gegq55.mp3"
     },
     {
         "id": 58,
-        "anime": "Seishun Buta Yarou wa Santa Claus no Yume wo Minai - Opening 1",
-        "name": "\"Snowdrop\" by Conton Candy",
-        "video": "https://eudist.animemusicquiz.com/mr0yyaq3q5ol13sl.webm",
-        "mp3": "https://eudist.animemusicquiz.com/yvdzah.mp3"
+        "anime": "Princession Orchestra - Ending 5",
+        "name": "\"ONENESS HARMONY\" by ORCHERIA",
+        "video": "https://eudist.animemusicquiz.com/wbpirnoztatxvteh.webm",
+        "mp3": "https://eudist.animemusicquiz.com/9gee4l.mp3"
     },
     {
         "id": 59,
-        "anime": "Shuukan Ranobe Anime - Opening 1",
-        "name": "\"Hajimari no Aizu\" by Chihaya Yoshitake",
-        "video": "https://eudist.animemusicquiz.com/252iyxsd9bx3024v.webm",
-        "mp3": null
+        "anime": "Ranma ½ (2024) 2nd Season - Ending 1",
+        "name": "\"Panda Girl\" by nishina",
+        "video": "https://eudist.animemusicquiz.com/h9bzyh88glisfp7x.webm",
+        "mp3": "https://eudist.animemusicquiz.com/rg0v6h.mp3"
     },
     {
         "id": 60,
-        "anime": "Silent Witch: Chinmoku no Majo no Kakushigoto - Opening 1",
-        "name": "\"Feel\" by Hitsujibungaku",
-        "video": "https://eudist.animemusicquiz.com/8fxf7q85xgqibwn1.webm",
-        "mp3": "https://eudist.animemusicquiz.com/c5u76x.mp3"
+        "anime": "Ryuzoku II: The Mourner's Eyes - Ending 3",
+        "name": "\"Giver\" by ASCA",
+        "video": "https://eudist.animemusicquiz.com/a52ccka3dyx93efe.webm",
+        "mp3": "https://eudist.animemusicquiz.com/268hgs.mp3"
     },
     {
         "id": 61,
-        "anime": "Sono Bisque Doll wa Koi wo Suru Season 2 - Opening 1",
-        "name": "\"Ao to Kirameki\" by Spira Spica",
-        "video": "https://eudist.animemusicquiz.com/fs9vps9ebx7xuo3f.webm",
-        "mp3": null
+        "anime": "Saigo ni Hitotsu dake Onegai shitemo Yoroshii Deshou ka - Ending 1",
+        "name": "\"Inferior\" by Shiyui",
+        "video": "https://eudist.animemusicquiz.com/gh8xwtcm54n32x44.webm",
+        "mp3": "https://eudist.animemusicquiz.com/7bz4p8.mp3"
     },
     {
         "id": 62,
-        "anime": "Summer Pockets - Opening 2",
-        "name": "\"Finis Teller\" by Konomi Suzuki",
-        "video": "https://eudist.animemusicquiz.com/fh5tors2893hkpzu.webm",
-        "mp3": "https://eudist.animemusicquiz.com/x7z4b4.mp3"
+        "anime": "Sanda - Ending 1",
+        "name": "\"Diary\" by Soushi Sakiyama",
+        "video": "https://eudist.animemusicquiz.com/q2f6emzh20owu3wu.webm",
+        "mp3": "https://eudist.animemusicquiz.com/x1eq2b.mp3"
     },
     {
         "id": 63,
-        "anime": "Takopii no Genzai - Opening 1",
-        "name": "\"Happy Lucky Chappy\" by ano",
-        "video": "https://eudist.animemusicquiz.com/sl69wi0cunx6gf2a.webm",
-        "mp3": null
+        "anime": "Sawaranaide Kotesashi-kun - Ending 1",
+        "name": "\"Joujou↑High Tension\" by Palette Parade",
+        "video": "https://eudist.animemusicquiz.com/1onimxid290kif97.webm",
+        "mp3": "https://eudist.animemusicquiz.com/1naur1.mp3"
     },
     {
         "id": 64,
-        "anime": "Tate no Yuusha no Nariagari Season 4 - Opening 1",
-        "name": "\"Resolution\" by MADKID",
-        "video": "https://eudist.animemusicquiz.com/6646wfeslkvxq6r4.webm",
-        "mp3": "https://eudist.animemusicquiz.com/k0o46m.mp3"
+        "anime": "Shabake - Ending 1",
+        "name": "\"Myaku-myaku\" by KAFUNÉ",
+        "video": "https://eudist.animemusicquiz.com/rkywc3i21mdb7cwv.webm",
+        "mp3": "https://eudist.animemusicquiz.com/knuxv1.mp3"
     },
     {
         "id": 65,
-        "anime": "Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu 2nd Season - Opening 1",
-        "name": "\"CALLING†\" by Kaede Higuchi",
-        "video": "https://eudist.animemusicquiz.com/1a85oa7372ynvlpn.webm",
-        "mp3": "https://eudist.animemusicquiz.com/kmzx5g.mp3"
+        "anime": "Shinjiteita Nakama-tachi ni Dungeon Okuchi de Korosarekaketa ga Gift \"Mugen Gacha\" de Level 9999 no Nakama-tachi o Te ni Irete Moto Party Member to Sekai ni Fukushuu & \"Zamaa!\" Shimasu! - Ending 1",
+        "name": "\"Shirogarasu\" by Nowlu",
+        "video": "https://eudist.animemusicquiz.com/7e9cu1e8b4q7okw3.webm",
+        "mp3": "https://eudist.animemusicquiz.com/g0h6f5.mp3"
     },
     {
         "id": 66,
-        "anime": "Tensei Soushu no Hadou-tan: Subete wo Nomikomu Sakana to Haiagaru - Opening 1",
-        "name": "\"Hoozuki\" by CROWN HEAD",
-        "video": "https://www.youtube.com/watch?v=rFQuAWU6MzI",
+        "anime": "Shuumatsu no Walküre III - Ending 1",
+        "name": "\"Last breath, Last record\" by Saori Hayami",
+        "video": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
         "mp3": null
     },
     {
         "id": 67,
-        "anime": "Tougen Anki - Opening 1",
-        "name": "\"OVERNIGHT\" by THE ORAL CIGARETTES",
-        "video": "https://eudist.animemusicquiz.com/9su0s7g0ahutvl3e.webm",
-        "mp3": "https://eudist.animemusicquiz.com/86iyg9.mp3"
+        "anime": "Shuumatsu Touring - Ending 1",
+        "name": "\"Glide\" by Myuk",
+        "video": "https://eudist.animemusicquiz.com/8p0jdducy7qlzd00.webm",
+        "mp3": "https://eudist.animemusicquiz.com/58zraa.mp3"
     },
     {
         "id": 68,
-        "anime": "Tsuihousha Shokudou e Youkoso! - Opening 1",
-        "name": "\"Unique\" by Dannie May",
-        "video": "https://eudist.animemusicquiz.com/uw3bo727nq3le6dn.webm",
-        "mp3": null
+        "anime": "SI-VIS: The Sound of Heroes - Ending 1",
+        "name": "\"FRIENDS & SMILE\" by SI-VIS",
+        "video": "https://eudist.animemusicquiz.com/2bniuo1cn2eg1o1n.webm",
+        "mp3": "https://eudist.animemusicquiz.com/56o69s.mp3"
     },
     {
         "id": 69,
-        "anime": "Tsuyokute New Saga - Opening 1",
-        "name": "\"Enja\" by 4s4ki",
-        "video": "https://eudist.animemusicquiz.com/mlu1nf8c1l1tcdry.webm",
-        "mp3": "https://eudist.animemusicquiz.com/fx5wqo.mp3"
+        "anime": "Sozai Saishuka no Isekai Ryokouki - Ending 1",
+        "name": "\"Mugen Trip\" by Nakigoto",
+        "video": "https://eudist.animemusicquiz.com/x3vaf3k37ps2zm4r.webm",
+        "mp3": "https://eudist.animemusicquiz.com/w6be8w.mp3"
     },
     {
         "id": 70,
-        "anime": "Turkey! - Opening 1",
-        "name": "\"Hyakunichisou\" by Nagano-ken Ikkoku-kan Koukou Bowling-bu",
-        "video": "https://eudist.animemusicquiz.com/iv1x470k73at7tsn.webm",
-        "mp3": "https://eudist.animemusicquiz.com/kkss2l.mp3"
+        "anime": "Spy x Family Season 3 - Ending 1",
+        "name": "\"Actor\" by Lilas Ikuta",
+        "video": "https://eudist.animemusicquiz.com/mgra2yv8hvzmtrs3.webm",
+        "mp3": "https://eudist.animemusicquiz.com/3wfdzi.mp3"
     },
     {
         "id": 71,
-        "anime": "Uchuujin MuuMuu - Opening 2",
-        "name": "\"MOVE MOVE\" by a-ko",
-        "video": "https://eudist.animemusicquiz.com/3ku7kiy0sunop9lc.webm",
-        "mp3": null
+        "anime": "Taiyou yori mo Mabushii Hoshi - Ending 1",
+        "name": "\"Saishinbanashi\" by WANUKA",
+        "video": "https://eudist.animemusicquiz.com/y7bb6tx1z5gdcqhy.webm",
+        "mp3": "https://eudist.animemusicquiz.com/p6rkgh.mp3"
     },
     {
         "id": 72,
-        "anime": "Utagoe wa Mille-Feuille - Opening 1",
-        "name": "\"Omoidebanashi\" by Temarizawa Koukou Acappella-bu",
-        "video": "https://eudist.animemusicquiz.com/922s39lbxc66qvfp.webm",
-        "mp3": "https://eudist.animemusicquiz.com/k8bz3v.mp3"
+        "anime": "Tensei Akujo no Kuro Rekishi - Ending 1",
+        "name": "\"Regene\" by Zerofrom",
+        "video": "https://eudist.animemusicquiz.com/rpsqjh6j600oig33.webm",
+        "mp3": "https://eudist.animemusicquiz.com/ckob7j.mp3"
     },
     {
         "id": 73,
-        "anime": "Watari-kun no xx ga Houkai Sunzen - Opening 1",
-        "name": "\"Yuurei ni Naritai\" by 'Yuika'",
-        "video": "https://eudist.animemusicquiz.com/vyuxsvuhp2w7kqug.webm",
-        "mp3": "https://eudist.animemusicquiz.com/k9pb6e.mp3"
+        "anime": "The Lenticulars - Ending 1",
+        "name": "\"The Lenticulars\" by Scenarioart",
+        "video": "https://files.catbox.moe/l6wbn5.mp4",
+        "mp3": null
     },
     {
         "id": 74,
-        "anime": "Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (※Muri ja Nakatta!?) - Opening 1",
-        "name": "\"Muri Muri Shinkaron\" by Akari Nanawo",
-        "video": "https://eudist.animemusicquiz.com/y44aumygthfpxmkm.webm",
-        "mp3": null
+        "anime": "Tomodachi no Imouto ga Ore ni dake Uzai - Ending 1",
+        "name": "\"Hoshi no Kodou\" by Kohana Lam",
+        "video": "https://eudist.animemusicquiz.com/jl9gc5pj3nrbzm5j.webm",
+        "mp3": "https://eudist.animemusicquiz.com/lzsb03.mp3"
     },
     {
         "id": 75,
-        "anime": "Witch Watch - Opening 2",
-        "name": "\"Tokihanate!\" by Hashimero",
-        "video": "https://eudist.animemusicquiz.com/xz21ai4dt4soxcfj.webm",
-        "mp3": null
+        "anime": "Tondemo Skill de Isekai Hourou Meshi 2 - Ending 1",
+        "name": "\"SALT AND PEPPER\" by chelmico",
+        "video": "https://eudist.animemusicquiz.com/22d75rmrxqvvbtna.webm",
+        "mp3": "https://eudist.animemusicquiz.com/9iwzjz.mp3"
     },
     {
         "id": 76,
-        "anime": "Yofukashi no Uta Season 2 - Opening 1",
-        "name": "\"Mirage\" by Creepy Nuts",
-        "video": "https://eudist.animemusicquiz.com/h2k2jhypffqxok6z.webm",
-        "mp3": "https://eudist.animemusicquiz.com/45lb8s.mp3"
+        "anime": "Tougen Anki - Ending 2",
+        "name": "\"ACTION\" by eill",
+        "video": "https://eudist.animemusicquiz.com/kgkigfadisrrwgj8.webm",
+        "mp3": "https://eudist.animemusicquiz.com/r98i13.mp3"
     },
     {
         "id": 77,
-        "anime": "Yuusha Party wo Tsuihou sareta Shiromadoushi, S-Rank Boukensha ni Hirowareru: Kono Shiromadoushi ga Kikakugai Sugiru - Opening 1",
-        "name": "\"Junjou de Are.\" by Gakuto Kajiwara",
-        "video": "https://eudist.animemusicquiz.com/ldxtqtpezlsk5ywq.webm",
-        "mp3": "https://eudist.animemusicquiz.com/lkrl9w.mp3"
+        "anime": "Toujima Tanzaburou wa Kamen Rider ni Naritai - Ending 1",
+        "name": "\"One More Time\" by TeddyLoid feat. Ryoji Tokito",
+        "video": "https://eudist.animemusicquiz.com/p0vgkkwisc3yajax.webm",
+        "mp3": "https://eudist.animemusicquiz.com/7ilqsb.mp3"
     },
     {
         "id": 78,
-        "anime": "Zutaboro Reijou wa Ane no Moto Konyakusha ni Dekiai sareru - Opening 1",
-        "name": "\"Gesshoku\" by krage",
-        "video": "https://eudist.animemusicquiz.com/xhl5mv39oaaiwprl.webm",
-        "mp3": "https://eudist.animemusicquiz.com/nk2dqq.mp3"
+        "anime": "Towa no Yuugure - Ending 1",
+        "name": "\"Two Of Us\" by Hana Hope",
+        "video": "https://eudist.animemusicquiz.com/dca219quuwryawea.webm",
+        "mp3": "https://eudist.animemusicquiz.com/xfqygc.mp3"
+    },
+    {
+        "id": 79,
+        "anime": "Ugoku! Neko Mukashibanashi - Ending 1",
+        "name": "\"Muchuu Neko\" by haku.",
+        "video": "https://eudist.animemusicquiz.com/nf6lcu0sqwkira9p.webm",
+        "mp3": null
+    },
+    {
+        "id": 80,
+        "anime": "Uma Musume: Cinderella Gray 2nd Season - Ending 1",
+        "name": "\"Futari\" by Tomoyo Takayanagi & Naomi Oozora",
+        "video": "https://eudist.animemusicquiz.com/msm2drinalvpnfb2.webm",
+        "mp3": "https://eudist.animemusicquiz.com/h21tqq.mp3"
+    },
+    {
+        "id": 81,
+        "anime": "Wandance - Ending 1",
+        "name": "\"Wondrous\" by ELSEE",
+        "video": "https://eudist.animemusicquiz.com/wqhf5hpnt5cdn830.webm",
+        "mp3": "https://eudist.animemusicquiz.com/51oft5.mp3"
+    },
+    {
+        "id": 82,
+        "anime": "Watari-kun no xx ga Houkai Sunzen - Ending 2",
+        "name": "\"Shippai Shinai Menhera no Sodatekata\" by Yurina Hirate",
+        "video": "https://eudist.animemusicquiz.com/y7g0i5l50b1fpy00.webm",
+        "mp3": "https://eudist.animemusicquiz.com/fgxvi8.mp3"
+    },
+    {
+        "id": 83,
+        "anime": "Watashi o Tabetai, Hitodenashi - Ending 1",
+        "name": "\"Lily\" by Reina Ueda",
+        "video": "https://eudist.animemusicquiz.com/gs08mit959zpoxim.webm",
+        "mp3": "https://eudist.animemusicquiz.com/gt1ewt.mp3"
+    },
+    {
+        "id": 84,
+        "anime": "Yano-kun no Futsuu no Hibi - Ending 1",
+        "name": "\"Better Off\" by iScream",
+        "video": "https://eudist.animemusicquiz.com/ttudffy4tjtm9qxk.webm",
+        "mp3": "https://eudist.animemusicquiz.com/xsn3xh.mp3"
+    },
+    {
+        "id": 85,
+        "anime": "Yasei no Last Boss ga Arawareta! - Ending 1",
+        "name": "\"Migi Hidari\" by Yuka Nagase",
+        "video": "https://eudist.animemusicquiz.com/bkepjo9ka7jbddnp.webm",
+        "mp3": "https://eudist.animemusicquiz.com/5xeqoa.mp3"
     }
 ]
